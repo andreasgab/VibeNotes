@@ -284,9 +284,17 @@
                     "todo_days": 0,
                     "completed_at": null,
                     "last_active_date": "2026-12-04T15:38:37.894754"
+                },
+                "62": {
+                    "text": "Do the accesses for mubins team",
+                    "status": "chapter",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-04T17:11:33.021958"
                 }
             },
             "task_order": [
+                "62",
                 "61",
                 "60",
                 "59",
