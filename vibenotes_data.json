@@ -133,10 +133,12 @@
                 },
                 "31": {
                     "text": "Assess EY effort and organize to talk with Marianna",
-                    "status": "todo",
+                    "status": "done",
                     "todo_days": 10,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-04T15:32:08.893906"
+                    "completed_at": "2026-12-04T15:32:58.302838",
+                    "last_active_date": "2026-12-04T15:32:08.893906",
+                    "return_status": "todo",
+                    "return_title": "S15"
                 },
                 "32": {
                     "text": "Coa dataset sent to Genny contains codes not found in inadvance. They could still be found in inarrear. Maybe anti join with that column as well",
@@ -235,24 +237,30 @@
                 },
                 "56": {
                     "text": "Send control 243 as Marianna requested",
-                    "status": "todo",
+                    "status": "done",
                     "todo_days": 2,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-04T15:32:08.893906"
+                    "completed_at": "2026-12-04T15:33:21.432460",
+                    "last_active_date": "2026-12-04T15:32:08.893906",
+                    "return_status": "todo",
+                    "return_title": "S15"
                 },
                 "57": {
                     "text": "Update confluence page, put all the queries in it. Make sure nothing is forgotten. Check them out with the guys before the review. Say that one more task will be the final Day checks after Ioannis sign off",
-                    "status": "bp",
+                    "status": "done",
                     "todo_days": 2,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-04T15:32:08.893906"
+                    "completed_at": "2026-12-04T15:32:54.010699",
+                    "last_active_date": "2026-12-04T15:32:08.893906",
+                    "return_status": "bp",
+                    "return_title": "Business Performance"
                 },
                 "58": {
                     "text": "Monday mega list: send Marianna the 243, work on confluence and arrange peer review, schedule meeting with fcrm brm, ",
-                    "status": "other",
+                    "status": "done",
                     "todo_days": 2,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-04T15:32:08.893906"
+                    "completed_at": "2026-12-04T15:33:16.542621",
+                    "last_active_date": "2026-12-04T15:32:08.893906",
+                    "return_status": "other",
+                    "return_title": "Other"
                 }
             },
             "task_order": [
