@@ -268,9 +268,17 @@
                     "todo_days": 0,
                     "completed_at": null,
                     "last_active_date": "2026-12-04T15:34:16.132900"
+                },
+                "60": {
+                    "text": "Speak with viktor before anything else. Send mom to current stakeholders so the issue closes. Get update from charissis regarding his list. Maybe engage with allagiannis so an initial discussion happens before Q4",
+                    "status": "bp",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-04T15:35:27.881086"
                 }
             },
             "task_order": [
+                "60",
                 "59",
                 "58",
                 "57",
