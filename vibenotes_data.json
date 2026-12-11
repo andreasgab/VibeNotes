@@ -232,10 +232,12 @@
                 },
                 "55": {
                     "text": "Write instructions on how to use GitHub desktop within Citrix. (Create shortcut of folder to find through Jupyter, then the commands in vs code terminal for usr name, email, all put in guide)",
-                    "status": "chapter",
+                    "status": "done",
                     "todo_days": 4,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-10T15:23:27.734063"
+                    "completed_at": "2026-12-11T13:12:53.440605",
+                    "last_active_date": "2026-12-10T15:23:27.734063",
+                    "return_status": "chapter",
+                    "return_title": "Chapter"
                 },
                 "56": {
                     "text": "Send control 243 as Marianna requested",
@@ -272,7 +274,7 @@
                     "last_active_date": "2026-12-10T15:23:27.734063"
                 },
                 "60": {
-                    "text": "Speak with viktor before anything else. Send mom to current stakeholders so the issue closes. Get update from charissis regarding his list. Maybe engage with allagiannis so an initial discussion happens before Q4",
+                    "text": "Speak with viktor before anything else. Send mom to current stakeholders so the issue closes. Get update from charissis regarding his list",
                     "status": "bp",
                     "todo_days": 2,
                     "completed_at": null,
@@ -314,9 +316,35 @@
                     "todo_days": 0,
                     "completed_at": null,
                     "last_active_date": "2026-12-11T13:10:31.017896"
+                },
+                "66": {
+                    "text": "List the present chan econ issues and pre refine them with the team",
+                    "status": "done",
+                    "todo_days": 0,
+                    "completed_at": "2026-12-11T13:12:00.592168",
+                    "last_active_date": "2026-12-11T13:11:57.356709",
+                    "return_status": "bp",
+                    "return_title": "Business Performance"
+                },
+                "67": {
+                    "text": "Comp matrix will be engaged in a future sprint. -> engage with allagiannis so an initial discussion happens before Q4",
+                    "status": "bp",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-11T13:12:24.681591"
+                },
+                "68": {
+                    "text": "Update control 237 description for both the core report and the multiple contract query",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-11T13:13:19.651617"
                 }
             },
             "task_order": [
+                "68",
+                "67",
+                "66",
                 "65",
                 "64",
                 "63",
