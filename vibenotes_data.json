@@ -300,9 +300,25 @@
                     "todo_days": 0,
                     "completed_at": null,
                     "last_active_date": "2026-12-10T15:33:16.188383"
+                },
+                "64": {
+                    "text": "Tell Marianna she needs to contact brm for the 2 exports. We can help if needed",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-11T13:10:04.458967"
+                },
+                "65": {
+                    "text": "Create tasks and tickets for chan econ issues",
+                    "status": "bp",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-11T13:10:31.017896"
                 }
             },
             "task_order": [
+                "65",
+                "64",
                 "63",
                 "62",
                 "61",
