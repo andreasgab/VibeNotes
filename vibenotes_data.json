@@ -334,11 +334,13 @@
                     "last_active_date": "2026-12-11T13:12:24.681591"
                 },
                 "68": {
-                    "text": "Update control 237 description for both the core report and the multiple contract query",
-                    "status": "todo",
+                    "text": "Create a multiple contract prompt report.\nUpdate control 237 description for both the core report and the multiple contract report.\nThen update the confluence with the changes ",
+                    "status": "done",
                     "todo_days": 0,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-11T13:13:19.651617"
+                    "completed_at": "2026-12-11T13:14:30.311866",
+                    "last_active_date": "2026-12-11T13:13:19.651617",
+                    "return_status": "todo",
+                    "return_title": "S15"
                 }
             },
             "task_order": [
