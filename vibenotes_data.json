@@ -348,9 +348,17 @@
                     "todo_days": 0,
                     "completed_at": null,
                     "last_active_date": "2026-12-11T13:38:33.153482"
+                },
+                "70": {
+                    "text": "For EY: make the 3 samples be selected in a single SQL query with multiple select statements, so it functions as a report in sap bo",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-11T13:41:35.586710"
                 }
             },
             "task_order": [
+                "70",
                 "69",
                 "68",
                 "67",
