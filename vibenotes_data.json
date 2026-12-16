@@ -328,12 +328,10 @@
                 },
                 "67": {
                     "text": "Comp matrix will be engaged in a future sprint. -> engage with allagiannis so an initial discussion happens before Q4",
-                    "status": "done",
+                    "status": "bp",
                     "todo_days": 1,
-                    "completed_at": "2026-12-16T07:58:28.637571",
-                    "last_active_date": "2026-12-15T08:26:39.946704",
-                    "return_status": "bp",
-                    "return_title": "Business Performance"
+                    "completed_at": null,
+                    "last_active_date": "2026-12-16T08:00:38.055062"
                 },
                 "68": {
                     "text": "Create a multiple contract prompt report.\nUpdate control 237 description for both the core report and the multiple contract report.\nThen update the confluence with the changes ",
