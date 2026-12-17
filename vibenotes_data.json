@@ -500,9 +500,17 @@
                     "todo_days": 0,
                     "completed_at": null,
                     "last_active_date": "2026-12-17T08:26:32.901551"
+                },
+                "78": {
+                    "text": "Xarti toualetas",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-17T08:27:31.451852"
                 }
             },
             "task_order": [
+                "78",
                 "77",
                 "76",
                 "75",
