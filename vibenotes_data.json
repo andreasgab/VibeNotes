@@ -465,9 +465,49 @@
                     "todo_days": 0,
                     "completed_at": null,
                     "last_active_date": "2026-12-17T08:25:21.443299"
+                },
+                "73": {
+                    "text": "Pariza",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-17T08:26:08.274190"
+                },
+                "74": {
+                    "text": "Feta",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-17T08:26:11.459293"
+                },
+                "75": {
+                    "text": "Ultrex Shampoo",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-17T08:26:19.760918"
+                },
+                "76": {
+                    "text": "Auga",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-17T08:26:25.543772"
+                },
+                "77": {
+                    "text": "Nutella",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-17T08:26:32.901551"
                 }
             },
             "task_order": [
+                "77",
+                "76",
+                "75",
+                "74",
+                "73",
                 "72"
             ]
         }
