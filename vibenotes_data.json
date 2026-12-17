@@ -507,9 +507,17 @@
                     "todo_days": 0,
                     "completed_at": null,
                     "last_active_date": "2026-12-17T08:27:31.451852"
+                },
+                "79": {
+                    "text": "Kafes kapsoules",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-17T08:28:37.698125"
                 }
             },
             "task_order": [
+                "79",
                 "78",
                 "77",
                 "76",
