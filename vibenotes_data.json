@@ -445,8 +445,33 @@
                     "hidden": false
                 }
             ]
+        },
+        "7": {
+            "id": 7,
+            "name": "SM",
+            "is_expiring": true,
+            "created_at": "2026-12-17T08:25:03.131564",
+            "sections": [
+                {
+                    "key": "todo",
+                    "title": "To-Do",
+                    "hidden": false
+                }
+            ],
+            "tasks": {
+                "72": {
+                    "text": "Merenda",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-17T08:25:21.443299"
+                }
+            },
+            "task_order": [
+                "72"
+            ]
         }
     },
-    "next_page_id": 7,
+    "next_page_id": 8,
     "next_task_id": 30
 }
