@@ -461,10 +461,12 @@
             "tasks": {
                 "72": {
                     "text": "Merenda",
-                    "status": "todo",
+                    "status": "done",
                     "todo_days": 1,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-20T20:35:46.568821"
+                    "completed_at": "2026-12-21T18:53:19.291540",
+                    "last_active_date": "2026-12-20T20:35:46.568821",
+                    "return_status": "todo",
+                    "return_title": "To-Do"
                 },
                 "73": {
                     "text": "Pariza",
@@ -486,10 +488,12 @@
                 },
                 "75": {
                     "text": "Ultrex Shampoo",
-                    "status": "todo",
+                    "status": "done",
                     "todo_days": 1,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-20T20:35:46.568821"
+                    "completed_at": "2026-12-21T18:53:17.841897",
+                    "last_active_date": "2026-12-20T20:35:46.568821",
+                    "return_status": "todo",
+                    "return_title": "To-Do"
                 },
                 "76": {
                     "text": "Auga",
@@ -502,10 +506,12 @@
                 },
                 "77": {
                     "text": "Nutella",
-                    "status": "todo",
+                    "status": "done",
                     "todo_days": 1,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-20T20:35:46.568821"
+                    "completed_at": "2026-12-21T18:53:16.300327",
+                    "last_active_date": "2026-12-20T20:35:46.568821",
+                    "return_status": "todo",
+                    "return_title": "To-Do"
                 },
                 "78": {
                     "text": "Xarti toualetas",
@@ -516,10 +522,12 @@
                 },
                 "79": {
                     "text": "Kafes kapsoules",
-                    "status": "todo",
+                    "status": "done",
                     "todo_days": 1,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-20T20:35:46.568821"
+                    "completed_at": "2026-12-21T18:53:13.597252",
+                    "last_active_date": "2026-12-20T20:35:46.568821",
+                    "return_status": "todo",
+                    "return_title": "To-Do"
                 },
                 "80": {
                     "text": "xartomantila",
