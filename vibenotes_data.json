@@ -425,7 +425,7 @@
                 {
                     "key": "other",
                     "title": "Other",
-                    "hidden": false
+                    "hidden": true
                 },
                 {
                     "key": "todo",
