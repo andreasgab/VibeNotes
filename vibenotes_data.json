@@ -373,9 +373,17 @@
                     "last_active_date": "2026-12-16T16:13:12.962749",
                     "return_status": "other",
                     "return_title": "Other"
+                },
+                "82": {
+                    "text": "Create f_subscr tickets for channel economics",
+                    "status": "bp",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-22T09:42:53.201032"
                 }
             },
             "task_order": [
+                "82",
                 "71",
                 "70",
                 "69",
