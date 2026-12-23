@@ -380,9 +380,17 @@
                     "todo_days": 1,
                     "completed_at": null,
                     "last_active_date": "2026-12-23T11:56:44.151152"
+                },
+                "83": {
+                    "text": "Catch-up with stakeholders regarding missing bill codes or product names: Loukas for vbu products, Thrasyvoulos for bill codes versioning, then decide who to contact for tv standalone and one play",
+                    "status": "bp",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-23T11:58:59.935900"
                 }
             },
             "task_order": [
+                "83",
                 "82",
                 "71",
                 "70",
