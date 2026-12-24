@@ -396,14 +396,22 @@
                     "last_active_date": "2026-12-24T08:11:25.082803"
                 },
                 "85": {
-                    "text": "EY audit:",
+                    "text": "EY audit: Bring both invalid and valid rows for detailed TP view (before vs after, detailed vs compact)",
                     "status": "todo",
                     "todo_days": 0,
                     "completed_at": null,
                     "last_active_date": "2026-12-24T08:54:59.736597"
+                },
+                "86": {
+                    "text": "EY audit: Create a 4th sample case, early termination with device",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-24T09:01:07.491554"
                 }
             },
             "task_order": [
+                "86",
                 "85",
                 "84",
                 "83",
