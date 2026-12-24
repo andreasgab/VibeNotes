@@ -71,9 +71,9 @@
                 "19": {
                     "text": "Control 235 non eligible s15 pobs, from det",
                     "status": "todo",
-                    "todo_days": 18,
+                    "todo_days": 19,
                     "completed_at": null,
-                    "last_active_date": "2026-12-23T11:56:44.151152"
+                    "last_active_date": "2026-12-24T11:57:18.581292"
                 },
                 "20": {
                     "text": "ibro fix m13 table error",
@@ -161,9 +161,9 @@
                 "41": {
                     "text": "Speak with Victor and align on historical records of the reports that are currently in the bi report folder and maybe decide that we will keep the last 6 months",
                     "status": "chapter",
-                    "todo_days": 15,
+                    "todo_days": 16,
                     "completed_at": null,
-                    "last_active_date": "2026-12-23T11:56:44.151152"
+                    "last_active_date": "2026-12-24T11:57:18.581292"
                 },
                 "42": {
                     "text": "Work on chan econ datasets (postpay vmb, beyond, connectivity)",
@@ -176,9 +176,9 @@
                 "47": {
                     "text": "S15 Change request: \u0397 \u039c\u03b1\u03c1\u03b9\u03ac\u03bd\u03bd\u03b1 \u03bd\u03b1 \u03ba\u03ac\u03bd\u03b5\u03b9 submit \u03c3\u03c4\u03bf demand \u03cc\u03c4\u03b9 \u03b8\u03ad\u03bb\u03b5\u03b9 \u03bd\u03b1 \u03b1\u03bb\u03bb\u03ac\u03be\u03b5\u03b9 \u03c4\u03bf treatment, \u03c4\u03cc\u03c4\u03b5 \u03b8\u03b1 \u03c4\u03bf \u03c3\u03c5\u03b6\u03b7\u03c4\u03ae\u03c3\u03bf\u03c5\u03bc\u03b5 \u03bc\u03b5 ibm",
                     "status": "todo",
-                    "todo_days": 13,
+                    "todo_days": 14,
                     "completed_at": null,
-                    "last_active_date": "2026-12-23T11:56:44.151152"
+                    "last_active_date": "2026-12-24T11:57:18.581292"
                 },
                 "49": {
                     "text": "S15 control 243 automation: Ensure quality and send email",
@@ -201,9 +201,9 @@
                 "51": {
                     "text": "Coupons report. Link between BAs found. Now I have to secure file, and then see their information in S15",
                     "status": "todo",
-                    "todo_days": 11,
+                    "todo_days": 12,
                     "completed_at": null,
-                    "last_active_date": "2026-12-23T11:56:44.151152"
+                    "last_active_date": "2026-12-24T11:57:18.581292"
                 },
                 "52": {
                     "text": "Write moms for Citrix meeting: 1. DNA will speak with cvms. \n2. DNA will assess the number of members\n3. DNA will go to security and make sure the installations are permitted\n4. \u039f\u03c0\u03bf\u03b9\u03bf\u03b4\u03ae\u03c0\u03bf\u03c4\u03b5 \u03b4\u03b9\u03b1\u03c6\u03bf\u03c1\u03b5\u03c4\u03b9\u03ba\u03cc \u03ae \u03ad\u03be\u03c4\u03c1\u03b1 configuration \u03c0\u03bf\u03c5 \u03b8\u03ad\u03bb\u03bf\u03c5\u03bc\u03b5, \u03bd\u03b1 \u03c4\u03bf\u03c5\u03c2 \u03c0\u03bf\u03cd\u03bc\u03b5 \u03c0\u03c9\u03c2 \u03b8\u03b1 \u03b3\u03af\u03bd\u03b5\u03b9 ",
@@ -289,9 +289,9 @@
                 "61": {
                     "text": "Mention this in next Citrix communication \n5. \u0391\u03bd \u03bf\u03b9 vois \u03b8\u03b1 \u03b2\u03bb\u03ad\u03c0\u03bf\u03c5\u03bd\u03b5 \u03ba\u03ac\u03c0\u03bf\u03b9\u03bf\u03bd \u03ba\u03bf\u03b9\u03bd\u03cc \u03c6\u03ac\u03ba\u03b5\u03bb\u03bf \u03bc\u03b5 \u03b5\u03bc\u03ac\u03c2. (Internal view vs External View)",
                     "status": "chapter",
-                    "todo_days": 8,
+                    "todo_days": 9,
                     "completed_at": null,
-                    "last_active_date": "2026-12-23T11:56:44.151152"
+                    "last_active_date": "2026-12-24T11:57:18.581292"
                 },
                 "62": {
                     "text": "Do the accesses for mubins team",
@@ -377,9 +377,9 @@
                 "82": {
                     "text": "Create f_subscr tickets for channel economics",
                     "status": "bp",
-                    "todo_days": 1,
+                    "todo_days": 2,
                     "completed_at": null,
-                    "last_active_date": "2026-12-23T11:56:44.151152"
+                    "last_active_date": "2026-12-24T11:57:18.581292"
                 },
                 "83": {
                     "text": "Catch-up with stakeholders regarding missing bill codes or product names: Loukas for vbu products, Thrasyvoulos for bill codes versioning, then decide who to contact for tv standalone and one play",
@@ -586,9 +586,9 @@
                 "78": {
                     "text": "Xarti toualetas",
                     "status": "todo",
-                    "todo_days": 3,
+                    "todo_days": 4,
                     "completed_at": null,
-                    "last_active_date": "2026-12-23T11:56:44.151152"
+                    "last_active_date": "2026-12-24T11:57:18.581292"
                 },
                 "79": {
                     "text": "Kafes kapsoules",
@@ -602,9 +602,9 @@
                 "80": {
                     "text": "xartomantila",
                     "status": "todo",
-                    "todo_days": 2,
+                    "todo_days": 3,
                     "completed_at": null,
-                    "last_active_date": "2026-12-23T11:56:44.151152"
+                    "last_active_date": "2026-12-24T11:57:18.581292"
                 }
             },
             "task_order": [
@@ -640,9 +640,9 @@
                 "81": {
                     "text": "Add a position column, so I can do aggregates by position. P1, P2, etc. Attaches to specific month periods",
                     "status": "highlights",
-                    "todo_days": 1,
+                    "todo_days": 2,
                     "completed_at": null,
-                    "last_active_date": "2026-12-23T11:56:44.151152"
+                    "last_active_date": "2026-12-24T11:57:18.581292"
                 }
             },
             "task_order": [
