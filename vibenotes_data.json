@@ -408,9 +408,17 @@
                     "todo_days": 0,
                     "completed_at": null,
                     "last_active_date": "2026-12-24T09:01:07.491554"
+                },
+                "87": {
+                    "text": "EY audit: A.6 Fetch all stg tables in the report",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-24T09:07:41.865295"
                 }
             },
             "task_order": [
+                "87",
                 "86",
                 "85",
                 "84",
