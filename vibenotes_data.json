@@ -384,9 +384,9 @@
                 "83": {
                     "text": "Catch-up with stakeholders regarding missing bill codes or product names: Loukas for vbu products, Thrasyvoulos for bill codes versioning, then decide who to contact for tv standalone and one play",
                     "status": "bp",
-                    "todo_days": 0,
+                    "todo_days": 1,
                     "completed_at": null,
-                    "last_active_date": "2026-12-23T11:58:59.935900"
+                    "last_active_date": "2026-12-24T11:59:10.287059"
                 },
                 "84": {
                     "text": "Run 1421 for the two months (B2)",
@@ -436,9 +436,17 @@
                     "todo_days": 0,
                     "completed_at": null,
                     "last_active_date": "2026-12-24T09:29:37.550523"
+                },
+                "91": {
+                    "text": "EY Audit: C2: Create fiwa for 2 specific months for all contracts. + RUN 1421 for all the msisdn for all the assets of all the contracts the fiwa run in those 2 months. This is to reconcile the fiwa with the 1421 msisdns",
+                    "status": "todo",
+                    "todo_days": 0,
+                    "completed_at": null,
+                    "last_active_date": "2026-12-24T11:59:10.077689"
                 }
             },
             "task_order": [
+                "91",
                 "90",
                 "89",
                 "88",
