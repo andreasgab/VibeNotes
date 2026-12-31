@@ -415,10 +415,12 @@
                 },
                 "87": {
                     "text": "EY audit: A.6 Fetch all stg tables in the report",
-                    "status": "todo",
+                    "status": "done",
                     "todo_days": 2,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-31T09:05:42.821467"
+                    "completed_at": "2026-12-31T11:26:27.551256",
+                    "last_active_date": "2026-12-31T09:05:42.821467",
+                    "return_status": "todo",
+                    "return_title": "S15"
                 },
                 "88": {
                     "text": "EY audit: Fetch D_Billing_Act Mitroo information in invoice billing page to reconcile with siebel",
