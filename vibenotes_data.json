@@ -388,13 +388,6 @@
                     "completed_at": null,
                     "last_active_date": "2026-12-31T09:05:42.821467"
                 },
-                "84": {
-                    "text": "Run 1421 for the two months (B2)",
-                    "status": "todo",
-                    "todo_days": 2,
-                    "completed_at": null,
-                    "last_active_date": "2026-12-31T09:05:42.821467"
-                },
                 "85": {
                     "text": "EY audit: Bring both invalid and valid rows for detailed TP view (before vs after, detailed vs compact)",
                     "status": "done",
@@ -441,7 +434,7 @@
                     "return_title": "S15"
                 },
                 "90": {
-                    "text": "EY Audit: Run 1421 for those 2 months",
+                    "text": "EY Audit B2: Run 1421 for those 2 months",
                     "status": "todo",
                     "todo_days": 2,
                     "completed_at": null,
@@ -463,7 +456,6 @@
                 "87",
                 "86",
                 "85",
-                "84",
                 "83",
                 "82",
                 "71",
